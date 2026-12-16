@@ -1,0 +1,38 @@
+{
+    "schemaVersion": 1,
+    "id": "shieldstate",
+    "version": "${version}",
+    "name": "Shield State",
+    "description": "Shows if a shield is ready or on axe cooldown right on the model, with a small crosshair bar.",
+    "authors": [
+        "creamblyy"
+    ],
+    "contact": {
+        "homepage": "https://modrinth.com/mod/shield-state",
+        "sources": "https://github.com/creamblyy/ShieldState",
+        "issues": "https://github.com/creamblyy/ShieldState/issues"
+    },
+    "license": "LGPL-3.0-or-later",
+    "icon": "assets/shieldstate/icon.png",
+    "environment": "client",
+    "entrypoints": {
+        "client": [
+            "creamblyy.shieldstate.fabric.ShieldStateClient"
+        ],
+        "modmenu": [
+            "creamblyy.shieldstate.fabric.integration.ModMenuIntegration"
+        ]
+    },
+    "mixins": [
+        "shieldstate.mixins.json"
+    ],
+    "depends": {
+        "fabricloader": ">=${loader_min}",
+        "minecraft": "${minecraft_range}",
+        "java": ">=25"
+    },
+    "suggests": {
+        "cloth-config": ">=${cloth_config_min}",
+        "modmenu": ">=${modmenu_min}"
+    }
+}

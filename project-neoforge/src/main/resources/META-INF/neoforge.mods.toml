@@ -1,0 +1,35 @@
+modLoader="javafml"
+loaderVersion="${loader_range}"
+license="LGPL-3.0-or-later"
+
+[[mods]]
+modId="shieldstate"
+version="${version}"
+displayName="Shield State"
+logoFile="assets/shieldstate/icon.png"
+authors="creamblyy"
+description='''Shows if a shield is ready or on axe cooldown right on the model, with a small crosshair bar.'''
+
+[[mixins]]
+config="shieldstate.mixins.json"
+
+[[dependencies.shieldstate]]
+modId="neoforge"
+type="required"
+versionRange="${neoforge_range}"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.shieldstate]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_range}"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.shieldstate]]
+modId="cloth_config"
+type="optional"
+versionRange="[${cloth_config_min},)"
+ordering="NONE"
+side="CLIENT"

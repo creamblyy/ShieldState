@@ -1,0 +1,17 @@
+{
+    "required": true,
+    "package": "creamblyy.shieldstate.mixin",
+    "compatibilityLevel": "${java_compat}",
+    "client": [
+        "ClientPacketListenerMixin",
+        "HudMixin",
+        "ItemInHandRendererMixin",
+        "MinecraftMixin",
+        "OptionsMixin",
+        "PlayerItemInHandLayerMixin",
+        "${shield_renderer_mixin}"
+    ],
+    "injectors": {
+        "defaultRequire": 1
+    }
+}

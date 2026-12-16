@@ -1,0 +1,41 @@
+name: Bug Report
+description: Report a bug or crash in Shield State
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: loader
+    attributes:
+      label: Mod Loader
+      options:
+        - Fabric
+        - Quilt
+        - NeoForge
+    validations:
+      required: true
+  - type: input
+    id: mc_version
+    attributes:
+      label: Minecraft Version
+      placeholder: "e.g. 26.2, 1.21.11, 1.21.4, 1.21.1"
+    validations:
+      required: true
+  - type: input
+    id: mod_version
+    attributes:
+      label: Shield State Version
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and steps to reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Crash Report / latest.log (if applicable)
+      render: text
